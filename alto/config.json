@@ -1,0 +1,45 @@
+{
+  "configured": false,
+  "user": {
+    "name": "",
+    "title": "",
+    "org": "",
+    "reply_style": "لهجة سعودية بسيطة وودية بدون رسميات، والمصطلحات التقنية بالإنجليزي",
+    "notion_writing_style": "عربية مهنية جاهزة للاجتماعات، عناوين قصيرة (٣–٨ كلمات) ووصف بجملة كاملة"
+  },
+  "timezone": "Asia/Riyadh",
+  "workweek": ["Sun", "Mon", "Tue", "Wed", "Thu"],
+  "schedule": {
+    "daily_brief": "07:15",
+    "weekly_session_day": "Thu",
+    "weekly_session_time": "12:15"
+  },
+  "notion": {
+    "home_url": "",
+    "tasks_ds": "",
+    "directives_ds": "",
+    "goals_ds": "",
+    "habits_ds": ""
+  },
+  "calendar": {
+    "provider": "google",
+    "calendar_id": ""
+  },
+  "email": {
+    "work": {"provider": "", "address": "", "folders": [], "read_only": true},
+    "personal": {"provider": "", "address": ""}
+  },
+  "read_only_sources": ["بريد العمل", "تقويم العمل", "Teams", "SharePoint/OneDrive العمل"],
+  "areas": ["العمل", "الدراسة", "المالية", "الصحة والرياضة", "شخصي"],
+  "area_rules": [],
+  "departments": ["عام"],
+  "defaults": {
+    "next_review_working_days": 3,
+    "delegated_followup_working_days": 10,
+    "urgent_if_deadline_within_working_days": 3,
+    "chase_sent_requests_after_working_days": 5,
+    "stale_after_days": 7,
+    "directive_stuck_after_days": 14
+  },
+  "autolog": true
+}
