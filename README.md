@@ -4,6 +4,12 @@
 
 **سكيل لـ Claude يحوّله إلى مساعد تنفيذي متكامل: يربط Notion والتقويم والبريد، ويسجل مهامك من المحادثة والإيميلات، ويتابع معك الإدارات، ويرسل لك ملخصًا كل صباح وجلسة مراجعة كل أسبوع.**
 
+<p align="center">
+<a href="https://claude.ai/customize/skills"><img src="https://img.shields.io/badge/2-Add_to_Claude-D97757?style=for-the-badge" alt="٢ أضفه إلى Claude"></a>
+&nbsp;
+<a href="https://github.com/A0794/alto/releases/latest/download/alto.skill"><img src="https://img.shields.io/badge/1-Download_skill-6E56CF?style=for-the-badge" alt="١ حمّل السكيل"></a>
+</p>
+
 صُمم لمدير مشغول عنده مهام كثيرة موزعة على إدارات وجهات، ويبي **رؤية تنفيذية** بدون ما يدخل في التفاصيل التقنية.
 
 ---
@@ -81,16 +87,22 @@
 4. **يفعّل الملخص اليومي والجلسة الأسبوعية** كمهام مجدولة، ويجربها معك.
 5. **يعطيك نسخة من السكيل مخصصة لك** ترفعها مرة وحدة.
 
-## التركيب
+## التركيب (ضغطتين)
 
-1. نزّل المستودع (**Code** ثم **Download ZIP**).
-2. اضغط مجلد `alto` لحاله كملف zip، وارفعه في Claude من قسم **Skills** في الإعدادات.
-3. اربط **Notion** (وما تبي من Google وMicrosoft) من إعدادات الموصلات.
-4. اكتب `/alto`.
+1. **اضغط الزر البنفسجي ١** فوق، وبينزل لك ملف `alto.skill`.
+2. **اضغط الزر البرتقالي ٢**، بيفتح لك صفحة السكيلات في Claude. اضغط **+** ثم **Upload a skill** واختر الملف.
+3. **اكتب `/alto`** في أي محادثة، وهو يكمل الإعداد معك بالأسئلة.
 
-**في Claude Code:** انسخ مجلد `alto` إلى `~/.claude/skills/`.
+> السكيلات تحتاج اشتراك Claude مدفوع. وإذا ما ظهرت الصفحة، فعّل السكيلات من الإعدادات أو اطلبها من مدير المؤسسة.
 
-> الملخص اليومي والجلسة الأسبوعية تحتاج ميزة **المهام المجدولة** في حسابك.
+<details>
+<summary>لمستخدمي Claude Code</summary>
+
+```bash
+git clone https://github.com/A0794/alto.git
+cp -r alto/alto ~/.claude/skills/
+```
+</details>
 
 ## الأمان والخصوصية
 
