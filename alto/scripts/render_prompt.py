@@ -14,6 +14,12 @@
 """
 import argparse, json, os, re, sys
 
+for _s in (sys.stdout, sys.stderr):   # Windows consoles/pipes default to cp1252/cp1256
+    try:
+        _s.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
