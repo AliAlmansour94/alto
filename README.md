@@ -87,22 +87,39 @@
 4. **يفعّل الملخص اليومي والجلسة الأسبوعية** كمهام مجدولة، ويجربها معك.
 5. **يعطيك نسخة من السكيل مخصصة لك** ترفعها مرة وحدة.
 
-## التركيب (ضغطتين)
+## التركيب
+
+### الطريقة الأسهل
+
+**في Claude (الموقع أو التطبيق): ضغطتين**
 
 1. **اضغط الزر البنفسجي ١** فوق، وبينزل لك ملف `alto.skill`.
 2. **اضغط الزر البرتقالي ٢**، بيفتح لك صفحة السكيلات في Claude. اضغط **+** ثم **Upload a skill** واختر الملف.
-3. **اكتب `/alto`** في أي محادثة، وهو يكمل الإعداد معك بالأسئلة.
+3. **اكتب `/alto`** في أي محادثة.
 
 > السكيلات تحتاج اشتراك Claude مدفوع. وإذا ما ظهرت الصفحة، فعّل السكيلات من الإعدادات أو اطلبها من مدير المؤسسة.
 
-<details>
-<summary>لمستخدمي Claude Code</summary>
+**في Claude Code: خله يثبّتها لك**
+
+افتح Claude Code، وانسخ النص هذا والصقه كامل:
+
+```
+ثبّت لي سكيل «Alto» من https://github.com/AliAlmansour94/alto
+1. نزّل آخر إصدار: https://github.com/AliAlmansour94/alto/releases/latest/download/alto.skill (ملف zip).
+2. فك ضغطه، وانسخ مجلد alto إلى مجلد سكيلات المستخدم: ~/.claude/skills/ (وفي ويندوز C:\Users\<اسمي>\.claude\skills\). إذا فيه نسخة قديمة استبدلها، لكن خل ملف config.json القديم كما هو إذا كان معبأ.
+3. تأكد إن الملف ~/.claude/skills/alto/SKILL.md موجود.
+4. قل لي أي موصل ناقص من الموصلات اللي يحتاجها (Notion إلزامي، والتقويم والبريد اختيارية)، وكيف أربطه.
+5. في الآخر قل لي: أعد تشغيل Claude Code واكتب /alto
+```
+
+بيطلب منك إذن قبل كل أمر، فوافق.
+
+### أو يدويًا في Claude Code
 
 ```bash
 git clone https://github.com/AliAlmansour94/alto.git
 cp -r alto/alto ~/.claude/skills/
 ```
-</details>
 
 ## الأمان والخصوصية
 
@@ -123,12 +140,18 @@ alto/
   references/notion-schema.md  هيكل النظام في Notion ومعاني الحالات
   references/daily-brief.md    قالب الملخص اليومي
   references/weekly-session.md قالب الجلسة الأسبوعية
+  CHANGES.md                   سجل التغييرات
+examples/
+  config.example.json          مثال على إعدادات معبأة
+  daily-prompt.example.txt     برومبت ملخص يومي مولَّد من المثال
+  sample-brief.md              شكل الملخص اليومي كما يصلك
 ```
 
 ## يتكامل مع
 
-- [**خطاب**](https://github.com/AliAlmansour94/khitab): الخطابات الرسمية على كليشة جهتك.
-- [**حوكمة**](https://github.com/AliAlmansour94/hawkama): المحاضر وتدقيق الحوكمة، والمهام اللي تطلع من المحاضر تنزل في Alto مباشرة.
+- [**خطاب**](https://github.com/AliAlmansour94/khitab): الخطابات الرسمية على كليشة جهتك، كملف Word جاهز.
+- [**حوكمة**](https://github.com/AliAlmansour94/hawkama): محاضر المجلس واللجان وتدقيق الحوكمة، والمهام اللي تطلع من المحاضر تنزل في Alto مباشرة.
+- [**حركة**](https://github.com/AliAlmansour94/harakah): فيديوهات موشن جرافيك عمودية بهوية جهتك وتعليق صوتي (في Claude Code).
 
 ## الترخيص
 
